@@ -12,6 +12,7 @@ Landing page: https://oceannadir.github.io/a-typing-game/
 2. Open `TYPING_GAME`, double-click **START.exe**.
 3. "Windows protected your PC"? Click **More info**, then **Run anyway**. Once is enough.
 4. The dashboard opens. Start with **Learn Python**.
+5. Done? Press **Export for exam** (top right). You get a clean folder or zip with only `typing_game.py` and `Resources`, no dashboard. That is what you hand in on Leho.
 
 You need the PROGFA engine from Leho first (Programming for Artists 1, 00_INSTALLATION).
 
@@ -24,6 +25,7 @@ You need the PROGFA engine from Leho first (Programming for Artists 1, 00_INSTAL
 - **Look and sound**: sprite sheets, props, particles, fonts, sound effects and music.
 - **The code**: click any line and it explains itself, plus what the exam might ask.
 - **Play**: a browser mirror for instant testing, and the real game with a profiler.
+- **Export for exam**: a clean copy of your game without the dashboard, as a folder or a zip for Leho.
 
 ## Contact
 
