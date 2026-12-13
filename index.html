@@ -37,9 +37,11 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 .brand{font:26px var(--serif);letter-spacing:-.5px}
 .top .sp{flex:1}
 .top .btn{padding:7px 16px;font-size:14px}
+.top .btn.fill{padding:10px 26px;font-size:17px;background:var(--c);color:#000;box-shadow:3px 3px 0 #000}
+.top .btn.fill:hover{background:#000;color:#fff}
 @media (max-width:600px){.top .hide{display:none}.brand{font-size:21px}}
 </style>
-<header class="top"><span class="clock" id="clock">00:00:00</span><span class="brand">a typing game.</span><span class="sp"></span><a class="btn hide" href="#inside">what's inside</a><a class="btn fill" href="#download" data-dl>Download</a></header>
+<header class="top"><span class="clock" id="clock">00:00:00</span><span class="brand">a typing game.</span><span class="sp"></span><a class="btn hide" href="#inside">what's inside</a><a class="btn fill" href="#download" data-dl>Download ↓</a></header>
 
 <style>
 .hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:70px 16px 30px;text-align:center}
@@ -68,7 +70,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 <section class="ramp dots" id="ramp">
   <div class="wrap">
     <div id="noworries" style="margin-bottom:28px"></div>
-    <p class="lines" id="rampLines">a finished typing game, a Python course, an easy engine on top. learn it in <em>three days</em>.</p>
+    <p class="lines" id="rampLines">Got you, per usual.</p>
+    <p class="sub">Make the game just as you want it, learn the whole course and get good scores on the exam in like 3 days?</p>
   </div>
 </section>
 
@@ -96,7 +99,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 </section>
 
 <style>
-.days{position:relative;height:300vh;background:#000;color:#fff}
+.days{position:relative;height:165vh;background:#000;color:#fff}
 .days .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .days h2{font-size:clamp(44px,7vw,110px);line-height:.95;padding:0 32px;margin-bottom:34px}
 .days .track{display:flex;gap:28px;padding:0 32px;transform:translateX(calc(var(--p,0) * -1 * (100% - 100vw + 64px)));width:max-content}
@@ -140,7 +143,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 .dl{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 24px;background:var(--d);border-top:var(--line);border-bottom:var(--line)}
 .dl h2{font-size:clamp(56px,10vw,150px);line-height:.9}
 .dl p{max-width:56ch;margin:24px auto 34px;font-size:19px}
-.dl .btn{font-size:22px;padding:18px 40px}
+.dl .btn{font-size:clamp(24px,3.4vw,40px);padding:24px 64px;background:#000;color:#fff;box-shadow:8px 8px 0 var(--c)}
+.dl .btn:hover{background:var(--c);color:#000;box-shadow:8px 8px 0 #000}
 .dl small{display:block;margin-top:18px;font:13px var(--code)}
 </style>
 <section class="dl" id="download">
