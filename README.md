@@ -14,7 +14,7 @@ Landing page: https://oceannadir.github.io/a-typing-game/
 4. The dashboard opens. Start with **Learn Python**.
 5. Done? Press **Export for exam** (top right). You get a clean folder or zip with only `typing_game.py` and `Resources`, no dashboard. That is what you hand in on Leho.
 
-You need the PROGFA engine from Leho first (Programming for Artists 1, 00_INSTALLATION).
+Nothing to install first. If Python 3.12 is missing, START.exe asks once and installs it from python.org. The PROGFA engine, pygame and pillow then install by themselves. You need internet the first time.
 
 ## What is inside
 
